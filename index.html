@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Porsche aux 24 Heures du Mans</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --black: #0b0b0b;
+      --white: #f5f5f5;
+      --gray: #2e2e2e;
+      --red: #d5001c;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Roboto", Helvetica, Arial, sans-serif;
+      background-color: var(--black);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(11,11,11,0.9);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--gray);
+      z-index: 100;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 0;
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--white);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--red);
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      padding: 100px 0;
+      background: linear-gradient(
+        to right,
+        rgba(0,0,0,0.85),
+        rgba(0,0,0,0.3)
+      ),
+      url("images/porsche-963.jpg") center/cover no-repeat;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      margin-bottom: 25px;
+      color: #ddd;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: var(--red);
+      border-radius: 30px;
+      font-weight: 600;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background-color: #ff0022;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
+      padding: 80px 0;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    section p {
+      max-width: 700px;
+      color: #ccc;
+    }
+
+    /* ===== CARDS ===== */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background-color: #111;
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      font-size: 0.95rem;
+      color: #bbb;
+    }
+
+    /* ===== STATS ===== */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .stat {
+      background-color: #111;
+      padding: 30px;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .stat h3 {
+      font-size: 2rem;
+      color: var(--red);
+    }
+
+    .stat p {
+      margin-top: 10px;
+      color: #ccc;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      border-top: 1px solid var(--gray);
+      padding: 30px 0;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav">
+      <div class="logo">Porsche Le Mans</div>
+      <nav>
+        <ul>
+          <li><a href="#heritage">Héritage</a></li>
+          <li><a href="#modeles">Modèles Iconiques</a></li>
+          <li><a href="#palmares">Palmarès</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <h1>La légende Porsche aux 24 Heures du Mans</h1>
+      <p>19 victoires au général. Une domination fondée sur l’ingénierie, l’endurance et la performance pure.</p>
+      <a href="#modeles" class="btn">Découvrir l’histoire</a>
+    </div>
+  </section>
+
+  <!-- HERITAGE -->
+  <section id="heritage">
+    <div class="container">
+      <h2>Héritage</h2>
+      <p>
+        Depuis les années 1970, Porsche s’impose comme une référence absolue en endurance,
+        combinant fiabilité mécanique, innovation technologique et stratégie de course.
+      </p>
+    </div>
+  </section>
+
+  <!-- MODELES -->
+  <section id="modeles">
+    <div class="container">
+      <h2>Modèles iconiques</h2>
+
+      <div class="cards">
+        <div class="card">
+          <img src="images/porsche-917.jpg" alt="Porsche 917 au Mans">
+          <div class="card-content">
+            <h3>Porsche 917</h3>
+            <p>Prototype mythique des années 70, symbole de la première domination Porsche au Mans.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/porsche-956.jpg" alt="Porsche 956 / 962 Groupe C">
+          <div class="card-content">
+            <h3>Porsche 956 / 962</h3>
+            <p>Icône du Groupe C, référence absolue en matière d’efficacité et de constance.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/porsche-919.jpg" alt="Porsche 919 Hybrid LMP1">
+          <div class="card-content">
+            <h3>Porsche 919 Hybrid</h3>
+            <p>L’ère moderne de l’hybridation et de la performance énergétique en endurance.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="images/porsche-963.jpg" alt="Porsche 963 Hypercar">
+          <div class="card-content">
+            <h3>Porsche 963</h3>
+            <p>Hypercar contemporaine, héritière directe de l’ADN Porsche en endurance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PALMARES -->
+  <section id="palmares">
+    <div class="container">
+      <h2>Palmarès</h2>
+
+      <div class="stats">
+        <div class="stat">
+          <h3>19</h3>
+          <p>Victoires au général</p>
+        </div>
+        <div class="stat">
+          <h3>70+</h3>
+          <p>Participations</p>
+        </div>
+        <div class="stat">
+          <h3>4</h3>
+          <p>Ères technologiques majeures</p>
+        </div>
+        <div class="stat">
+          <h3>∞</h3>
+          <p>Héritage sportif</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Porsche Le Mans — Site non officiel à but pédagogique</p>
+  </footer>
+
+</body>
+</html>
+
+
